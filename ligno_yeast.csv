@@ -1,0 +1,78 @@
+Author,Year,Substrate,Yeast,Mean,Std Dev,N,SE,Strain Type,Fermentation type,Study
+Alessia Tropea,2014,Pineapple waste,Saccharomyces cerevisiae NCYC 2826,0.461333333,0.0260832,3,0.015059143,Wild,Mono-fermentation,Alessia Tropea_Saccharomyces cerevisiae NCYC 2826
+Antonio D. Moreno,2019,Wheat straw,Candida intermedia CBS 141442,0.28,0.014142136,2,0.01,Wild,Mono-fermentation,Antonio D. Moreno_Candida intermedia CBS 141442
+Antonio D. Moreno,2019,Wheat straw,Candida intermedia evolved,0.26,0.03,3,0.017320508,Engineered,Mono-fermentation,Antonio D. Moreno_Candida intermedia evolved
+Anuj Kumar Chandel,2006,Sugarcane bagasse,Candida shehatae NCIM 3501,0.3606,0.102794942,5,0.045971295,Wild,Mono-fermentation,Anuj Kumar Chandel_Candida shehatae NCIM 3501
+Asmamaw Tesfaw,2021,Wild Oat,Kluyveromyces marxianus ETP87,0.276066667,0.166053044,3,0.095870769,Wild,Mono-fermentation,Asmamaw Tesfaw_Kluyveromyces marxianus ETP87
+Asmamaw Tesfaw,2021,Grass pea,Kluyveromyces marxianus ETP87,0.191333333,0.136280348,3,0.078681496,Wild,Mono-fermentation,Asmamaw Tesfaw_Kluyveromyces marxianus ETP87
+Asmamaw Tesfaw,2021,Wild Oat,Pichia fermentans ETP22,0.476,0.460690786,3,0.265979949,Wild,Mono-fermentation,Asmamaw Tesfaw_Pichia fermentans ETP22
+Asmamaw Tesfaw,2021,Grass pea,Pichia fermentans ETP22,0.2275,0.184022417,3,0.106245392,Wild,Mono-fermentation,Asmamaw Tesfaw_Pichia fermentans ETP22
+Asmamaw Tesfaw,2021,Wild Oat ,Saccharomyces cerevisiae ETP53,0.397166667,0.209579539,3,0.121000803,Wild,Mono-fermentation,Asmamaw Tesfaw_Saccharomyces cerevisiae ETP53
+Asmamaw Tesfaw,2021,Grass pea,Saccharomyces cerevisiae ETP53,0.177,0.115117331,3,0.066463022,Wild,Mono-fermentation,Asmamaw Tesfaw_Saccharomyces cerevisiae ETP53
+C. Pasha,2007,Lantana camara,Saccharomyces cerevisiae ,0.431,0.018,3,0.010392305,Wild,Mono-fermentation,C. Pasha_Saccharomyces cerevisiae 
+C. Pasha,2012,Rice straw,Saccharomyces cerevisiae OC21,0.435333333,0.036018514,3,0.020795299,Wild,Mono-fermentation,C. Pasha_Saccharomyces cerevisiae OC21
+Chandrashekhar Banoth,2017,Rice straw,Saccharomyces cerevisiae OBC14,0.310666667,0.13424356,3,0.077505555,Wild,Mono-fermentation,Chandrashekhar Banoth_Saccharomyces cerevisiae OBC14
+Cong Du,2018,Corn cob, Spathaspora passalidarum ATCC MYA-4345,0.315,0.06363961,2,0.045,Wild,Mono-fermentation,Cong Du_ Spathaspora passalidarum ATCC MYA-4345
+David Orrego,2018,Coffee mucilage,Saccharomyces cerevisiae NRRL Y-1546,0.331428571,0.057569833,7,0.021759352,Wild,Mono-fermentation,David Orrego_Saccharomyces cerevisiae NRRL Y-1546
+E. Tomas Pejo,2010,Wheat straw,Saccharomyces cerevisiae,0.318333333,0.05492419,6,0.022422707,Wild,Mono-fermentation,E. Tomas Pejo_Saccharomyces cerevisiae
+E. Tomas Pejo,2010,Wheat straw,Saccharomyces cerevisiae F12,0.308333333,0.05946988,6,0.024278477,Engineered,Mono-fermentation,E. Tomas Pejo_Saccharomyces cerevisiae F12
+Frank K. Agbogbo,2008,Corn stover,Pichia stipitis CBS6054,0.4,0.028284271,2,0.02,Wild,Mono-fermentation,Frank K. Agbogbo_Pichia stipitis CBS6054
+Frank K. Agbogbo,2008,Corn stover,Pichia stipitis CBS6054,0.403333333,0.011547005,3,0.006666667,Engineered,Mono-fermentation,Frank K. Agbogbo_Pichia stipitis CBS6054
+Harinder Singh Oberoi,2012,Rice straw,Pichia kudriavzevii HOP-1,0.24,0.01,3,0.005773503,Wild,Mono-fermentation,Harinder Singh Oberoi_Pichia kudriavzevii HOP-1
+J.M.M. Adams,2018,Miscanthus,Ethanol red yeast,0.05775,0.036390246,4,0.018195123,Wild,Mono-fermentation,J.M.M. Adams_Ethanol red yeast
+J.N. Nigam,2002,Water hyacinth,Pichia stipitis NRRLL Y-7124,0.35,0.01,3,0.005773503,Wild,Mono-fermentation,J.N. Nigam_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_A,2001,Hardwood,Pichia stipitis NRRLL Y-7124,0.193333333,0.132035349,3,0.076230644,Wild,Mono-fermentation,J.N. Nigam_A_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_A,2001,Hardwood,Pichia stipitis NRRLL Y-7124,0.316666667,0.060277138,3,0.034801022,Engineered,Mono-fermentation,J.N. Nigam_A_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_B,2001,Hardwood spent sulfite liquor,Pichia stipitis NRRLL Y-7124,0.3,0.01,3,0.005773503,Wild,Mono-fermentation,J.N. Nigam_B_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_B,2001,Hardwood spent sulfite liquor,Pichia stipitis NRRLL Y-7124,0.41,0.01,3,0.005773503,Engineered,Mono-fermentation,J.N. Nigam_B_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_B,2001,Hardwood spent sulfite liquor,Saccharomyces cerevisiae,0.47,0.01,3,0.005773503,Engineered,Mono-fermentation,J.N. Nigam_B_Saccharomyces cerevisiae
+J.N. Nigam_C,2001,Wheat straw,Pichia stipitis NRRLL Y-7124,0.35,0.01,3,0.005773503,Wild,Mono-fermentation,J.N. Nigam_C_Pichia stipitis NRRLL Y-7124
+J.N. Nigam_C,2001,Wheat straw,Pichia stipitis NRRLL Y-7124,0.41,0.01,3,0.005773503,Engineered,Mono-fermentation,J.N. Nigam_C_Pichia stipitis NRRLL Y-7124
+Ja Kyong Ko,2016,Rice straw,Saccharomyces cerevisiae SXA-R2P-E,0.46,0.01,3,0.005773503,Engineered,Mono-fermentation,Ja Kyong Ko_Saccharomyces cerevisiae SXA-R2P-E
+Ja Kyong Ko,2016,Hardwood (oak),Saccharomyces cerevisiae SXA-R2P-E,0.43,0.01,3,0.005773503,Engineered,Mono-fermentation,Ja Kyong Ko_Saccharomyces cerevisiae SXA-R2P-E
+Ja Kyong Ko,2018,Sugarcane ,Saccharomyces cerevisiae BY4741,0.13,0.005,2,0.003535534,Wild,Mono-fermentation,Ja Kyong Ko_Saccharomyces cerevisiae BY4741
+Ja Kyong Ko,2018,Sugarcane ,Saccharomyces cerevisiae SXA-R2P-E,0.1862,0.065293185,5,0.0292,Engineered,Mono-fermentation,Ja Kyong Ko_Saccharomyces cerevisiae SXA-R2P-E
+Jairam Choudhary ,2018,Rice straw,Saccharomyces cerevisiae JRC.6,0.191,0.005,3,0.002886751,Wild,Mono-fermentation,Jairam Choudhary _Saccharomyces cerevisiae JRC.6
+Jamaluddin,2023,Elephant grass,Candida tropicalis KBKTI.10.5.1 (Ct),0.38,0.098994949,2,0.07,Wild,Mono-fermentation,Jamaluddin_Candida tropicalis KBKTI.10.5.1 (Ct)
+Jamaluddin,2023,Elephant grass,Saccharomyces cerevisiae (Sc),0.64,0.042426407,2,0.03,Wild,Mono-fermentation,Jamaluddin_Saccharomyces cerevisiae (Sc)
+Jamaluddin,2023,Elephant grass,Fcs1 (Mutant of Sc&Ct),0.245,0.06363961,2,0.045,Engineered,Mono-fermentation,Jamaluddin_Fcs1 (Mutant of Sc&Ct)
+Jamaluddin,2023,Elephant grass,Fcs2 (Mutant of Sc&Ct),0.245,0.06363961,2,0.045,Engineered,Mono-fermentation,Jamaluddin_Fcs2 (Mutant of Sc&Ct)
+Jia Wu,2018,Rice husk,Saccharomyces cerevisiae NCYC 2826,0.03325,0.029981939,4,0.01499097,Wild,Mono-fermentation,Jia Wu_Saccharomyces cerevisiae NCYC 2826
+Jia Wu,2018,Rice straw,Saccharomyces cerevisiae NCYC 2826,0.0605,0.061473572,4,0.030736786,Wild,Mono-fermentation,Jia Wu_Saccharomyces cerevisiae NCYC 2826
+Jiale Heung,2024,Spent coffee grounds,Saccharomyces cerevisiae ,0.101,0.0002,3,0.00011547,Wild,Mono-fermentation,Jiale Heung_Saccharomyces cerevisiae 
+Jitendra Kumar Saini,2015,Wheat straw,Kluveromyces marxianus DBTIOC-35,0.323333333,0.011547005,3,0.006666667,Wild,Mono-fermentation,Jitendra Kumar Saini_Kluveromyces marxianus DBTIOC-35
+Joshua Osuigwe Madu,2017,Rice husk,Saccharomyces cerevisiae,0.034,0.005656854,2,0.004,Wild,Mono-fermentation,Joshua Osuigwe Madu_Saccharomyces cerevisiae
+Masaharu Tsuji,2014,Eucalyptus,Mrakia blollopis,0.335,0.077781746,2,0.055,Wild,Mono-fermentation,Masaharu Tsuji_Mrakia blollopis
+Masaharu Tsuji,2014,Japanese cedar,Mrakia blollopis,0.375,0.049497475,2,0.035,Wild,Mono-fermentation,Masaharu Tsuji_Mrakia blollopis
+Mujgan Telli Okur,2008,Sunflower seed hull,Pichia stipitis NRRL Y-7124,0.290625,0.049594186,16,0.012398547,Wild,Mono-fermentation,Mujgan Telli Okur_Pichia stipitis NRRL Y-7124
+Nurdan Eken Saracoglu,2000,Corn cob,Pichia stipitis NRRL Y-7124,0.395714286,0.038234863,7,0.01445142,Wild,Mono-fermentation,Nurdan Eken Saracoglu_Pichia stipitis NRRL Y-7124
+Nurdan Eken Saracoglu,2000,Corn cob,Candida Shehatae NRRL Y-17024,0.217142857,0.0505682,7,0.019112983,Wild,Mono-fermentation,Nurdan Eken Saracoglu_Candida Shehatae NRRL Y-17024
+Peizhou Yang ,2018,Rice straw,sestc A. niger + sestc S. cerevisiae,0.013,0.001414214,2,0.001,Engineered,Co-fermentation,Peizhou Yang _sestc A. niger + sestc S. cerevisiae
+Seung Gon Wi,2013,Rice straw,Saccharomyces cerevisiae KCTC 7906,0.172,0.01,3,0.005773503,Wild,Mono-fermentation,Seung Gon Wi_Saccharomyces cerevisiae KCTC 7906
+Stefan Ruyteus,2015,Lignocellulosic medium,Saccharomyces cerevisiae EtOH red,0.55,0.014142136,2,0.01,Wild,Mono-fermentation,Stefan Ruyteus_Saccharomyces cerevisiae EtOH red
+Stefan Ruyteus,2015,Lignocellulosic medium,Saccharomyces cerevisiae ScOak 50,0.615,0.007071068,2,0.005,Wild,Mono-fermentation,Stefan Ruyteus_Saccharomyces cerevisiae ScOak 50
+Stefan Ruyteus,2015,Lignocellulosic medium,Metchnikowia pulcherrima ST1312/239 MP,0.195,0.275771645,2,0.195,Wild,Mono-fermentation,Stefan Ruyteus_Metchnikowia pulcherrima ST1312/239 MP
+Stefan Ruyteus,2015,Lignocellulosic medium,Wickerhamomyces anomalus ST1312/061 PAG2,0.57,0.028284271,2,0.02,Wild,Mono-fermentation,Stefan Ruyteus_Wickerhamomyces anomalus ST1312/061 PAG2
+Stefan Ruyteus,2015,Lignocellulosic medium,Pichia kudriavzevii ST1312/230 PK,0.44,0.014142136,2,0.01,Wild,Mono-fermentation,Stefan Ruyteus_Pichia kudriavzevii ST1312/230 PK
+Supawadee Polprasert,2021,Palm Empty Fruit Branch,Saccharomyces cerevisiae TISTR5339,0.0635,0.028282503,6,0.011546284,Wild,Mono-fermentation,Supawadee Polprasert_Saccharomyces cerevisiae TISTR5339
+Supawadee Polprasert,2021,Palm Empty Fruit Branch,Saccharomyces cerevisiae + Pichia stipitis,0.0523,0.017480465,10,0.005527808,Wild,Co-fermentation,Supawadee Polprasert_Saccharomyces cerevisiae + Pichia stipitis
+Tanmoy Roy Tusher,2022,Pteris vittata,Kluveromyces marxianus ,0.197,0.06,2,0.042426407,Engineered,Mono-fermentation,Tanmoy Roy Tusher_Kluveromyces marxianus 
+Tanmoy Roy Tusher,2022,Pteris vittata,Kluveromyces marxianus,0.059,0.02,2,0.014142136,Wild,Mono-fermentation,Tanmoy Roy Tusher_Kluveromyces marxianus
+Tanmoy Roy Tusher,2022,Pteris vittata,Bacillus subtilis (Type 2) + Kluveromyces marxianus,0.485,0.03,2,0.021213203,Engineered,Co-fermentation,Tanmoy Roy Tusher_Bacillus subtilis (Type 2) + Kluveromyces marxianus
+Tanmoy Roy Tusher,2022,Pteris vittata,Bacillus subtilis (Type 1) + Kluveromyces marxianus,0.024,0.005,2,0.003535534,Engineered,Co-fermentation,Tanmoy Roy Tusher_Bacillus subtilis (Type 1) + Kluveromyces marxianus
+Tanmoy Roy Tusher,2022,Sugarcane bagasse,Kluveromyces marxianus ,0.597,0.07,2,0.049497475,Engineered,Mono-fermentation,Tanmoy Roy Tusher_Kluveromyces marxianus 
+Tanmoy Roy Tusher,2022,Sugarcane bagasse,Kluveromyces marxianus,0.035,0.03,2,0.021213203,Wild,Mono-fermentation,Tanmoy Roy Tusher_Kluveromyces marxianus
+Tanmoy Roy Tusher,2022,Sugarcane bagasse,Bacillus subtilis (Type 2) + Kluveromyces marxianus,0.569,0.04,2,0.028284271,Engineered,Co-fermentation,Tanmoy Roy Tusher_Bacillus subtilis (Type 2) + Kluveromyces marxianus
+Tanmoy Roy Tusher,2022,Sugarcane bagasse,Bacillus subtilis (Type 1) + Kluveromyces marxianus,0.181,0.01,2,0.007071068,Engineered,Co-fermentation,Tanmoy Roy Tusher_Bacillus subtilis (Type 1) + Kluveromyces marxianus
+Tariq Aziz,2023,Rice straw,Saccharomyces cerevisiae,0.41,0.014142136,2,0.01,Wild,Mono-fermentation,Tariq Aziz_Saccharomyces cerevisiae
+Tetsuya Goshima,2013,Japanese cedar ,Saccharomyces cerevisiae BY4743,0.494666667,0.053313538,3,0.030780586,Wild,Mono-fermentation,Tetsuya Goshima_Saccharomyces cerevisiae BY4743
+Tetsuya Goshima,2013,Japanese cedar ,Kluveromyces marxianus NBRC1777,0.472,0.052886671,3,0.030534134,Wild,Mono-fermentation,Tetsuya Goshima_Kluveromyces marxianus NBRC1777
+Tetsuya Goshima,2013,Japanese cedar ,Kluveromyces marxianus DMB1,0.471,0.123778027,3,0.071463277,Wild,Mono-fermentation,Tetsuya Goshima_Kluveromyces marxianus DMB1
+Tetsuya Goshima,2013,Eucalyptus,Saccharomyces cerevisiae BY4743,0.439333333,0.047162838,3,0.027229477,Wild,Mono-fermentation,Tetsuya Goshima_Saccharomyces cerevisiae BY4743
+Tetsuya Goshima,2013,Eucalyptus,Kluveromyces marxianus NBRC1777,0.3165,0.136471609,2,0.0965,Wild,Mono-fermentation,Tetsuya Goshima_Kluveromyces marxianus NBRC1777
+Tetsuya Goshima,2013,Eucalyptus,Kluveromyces marxianus DMB1,0.414666667,0.074567643,3,0.043051649,Wild,Mono-fermentation,Tetsuya Goshima_Kluveromyces marxianus DMB1
+Yogender Kumar Gowtham,2013,Swithgrass,Saccharomyces pastorians,0.300333333,0.01569501,3,0.009061518,Wild,Mono-fermentation,Yogender Kumar Gowtham_Saccharomyces pastorians
+Yogender Kumar Gowtham,2013,Swithgrass,Saccharomyces cerevisiae,0.263,0.008660254,3,0.005,Wild,Mono-fermentation,Yogender Kumar Gowtham_Saccharomyces cerevisiae
+Yuki Matano,2012,Rice straw,Saccharomyces cerevisiae NBRC1440,0.173,0.004,3,0.002309401,Wild,Mono-fermentation,Yuki Matano_Saccharomyces cerevisiae NBRC1440
+Yuki Matano,2013,Rice straw,Saccharomyces cerevisiae NBRC1440/B-EC3,0.216,0.004,3,0.002309401,Engineered,Mono-fermentation,Yuki Matano_Saccharomyces cerevisiae NBRC1440/B-EC3
+Zhu Shendong ,2006,Rice straw,Saccharomyces cerevisiae YC-097,0.3105,0.003535534,2,0.0025,Wild,Mono-fermentation,Zhu Shendong _Saccharomyces cerevisiae YC-097
